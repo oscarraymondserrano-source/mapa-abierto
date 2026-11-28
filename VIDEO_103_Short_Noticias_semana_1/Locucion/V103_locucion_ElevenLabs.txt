@@ -1,0 +1,14 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+Las cuatro noticias de GTA 6 de esta semana, en treinta segundos. <break time="0.4s" />
+
+Uno: el primer parche, que arregla cierres, el autoguardado y el nivel de búsqueda. <break time="0.4s" />
+
+Dos: se han cerrado varios proyectos para pasar GTA 6 a PC sin permiso. Versión oficial de PC, todavía ninguna. <break time="0.4s" />
+
+Tres: según Take-Two, 3.790 millones de dólares en el primer día. Récord del entretenimiento. <break time="0.4s" />
+
+Y cuatro: la banda sonora de Justice sale el 11 de diciembre. <break time="0.4s" />
+
+¿Qué noticia te ha sorprendido más? Te leo. <break time="0.4s" />

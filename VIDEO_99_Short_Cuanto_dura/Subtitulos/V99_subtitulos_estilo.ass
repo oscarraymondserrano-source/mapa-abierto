@@ -1,0 +1,25 @@
+[Script Info]
+Title: V99 subtítulos Mapa Abierto
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Marca,Inter Display,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:01.60,Marca,,0,0,0,,{\fad(60,40)}¿Cuánto dura GTA 6?
+Dialogue: 0,0:00:01.62,0:00:04.06,Marca,,0,0,0,,{\fad(60,40)}Prepárate, porque\Nva para largo.
+Dialogue: 0,0:00:04.43,0:00:06.70,Marca,,0,0,0,,{\fad(60,40)}Rob Nelson, de\NRockstar North, contó
+Dialogue: 0,0:00:06.72,0:00:08.88,Marca,,0,0,0,,{\fad(60,40)}que a él le llevó\Nunas {\c&H33D6FF&}80{\c&HFFFFFF&} {\c&H33D6FF&}horas{\c&HFFFFFF&} la
+Dialogue: 0,0:00:08.90,0:00:11.39,Marca,,0,0,0,,{\fad(60,40)}historia con algo de\Ncontenido opcional.
+Dialogue: 0,0:00:11.76,0:00:14.37,Marca,,0,0,0,,{\fad(60,40)}Si vas solo a la\Nhistoria, las guías
+Dialogue: 0,0:00:14.39,0:00:16.79,Marca,,0,0,0,,{\fad(60,40)}calculan entre 50\Ny 70 horas, con
+Dialogue: 0,0:00:16.81,0:00:18.17,Marca,,0,0,0,,{\fad(60,40)}unas 90 misiones.
+Dialogue: 0,0:00:18.54,0:00:20.95,Marca,,0,0,0,,{\fad(60,40)}Y si quieres hacerlo\Ntodo, mucho más.
+Dialogue: 0,0:00:20.97,0:00:23.45,Marca,,0,0,0,,{\fad(60,40)}Rockstar no ha dado\Nuna cifra oficial.
+Dialogue: 0,0:00:23.82,0:00:25.93,Marca,,0,0,0,,{\fad(60,40)}¿Cuántas horas llevas tú?\NTe leo.

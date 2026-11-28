@@ -1,0 +1,32 @@
+[Script Info]
+Title: V103 subtítulos Mapa Abierto
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Marca,Inter Display,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:02.06,Marca,,0,0,0,,{\fad(60,40)}Las cuatro noticias\Nde GTA 6 de
+Dialogue: 0,0:00:02.08,0:00:04.21,Marca,,0,0,0,,{\fad(60,40)}esta semana, en\Ntreinta segundos.
+Dialogue: 0,0:00:04.58,0:00:05.00,Marca,,0,0,0,,{\fad(60,40)}Uno:
+Dialogue: 0,0:00:05.02,0:00:07.32,Marca,,0,0,0,,{\fad(60,40)}el primer parche,\Nque arregla cierres,
+Dialogue: 0,0:00:07.34,0:00:09.70,Marca,,0,0,0,,{\fad(60,40)}el autoguardado y el\Nnivel de búsqueda.
+Dialogue: 0,0:00:10.07,0:00:10.61,Marca,,0,0,0,,{\fad(60,40)}Dos:
+Dialogue: 0,0:00:10.63,0:00:13.06,Marca,,0,0,0,,{\fad(60,40)}se han cerrado\Nvarios proyectos
+Dialogue: 0,0:00:13.08,0:00:15.73,Marca,,0,0,0,,{\fad(60,40)}para pasar GTA 6\Na PC sin permiso.
+Dialogue: 0,0:00:15.75,0:00:18.75,Marca,,0,0,0,,{\fad(60,40)}Versión oficial de\NPC, todavía ninguna.
+Dialogue: 0,0:00:19.12,0:00:19.74,Marca,,0,0,0,,{\fad(60,40)}Tres:
+Dialogue: 0,0:00:19.76,0:00:22.19,Marca,,0,0,0,,{\fad(60,40)}según Take-Two,\N3.790 millones
+Dialogue: 0,0:00:22.21,0:00:24.49,Marca,,0,0,0,,{\fad(60,40)}de dólares en\Nel primer día.
+Dialogue: 0,0:00:24.51,0:00:26.72,Marca,,0,0,0,,{\fad(60,40)}Récord del\Nentretenimiento.
+Dialogue: 0,0:00:27.09,0:00:27.82,Marca,,0,0,0,,{\fad(60,40)}Y cuatro:
+Dialogue: 0,0:00:27.84,0:00:29.55,Marca,,0,0,0,,{\fad(60,40)}la banda sonora\Nde Justice
+Dialogue: 0,0:00:29.57,0:00:31.17,Marca,,0,0,0,,{\fad(60,40)}sale el 11\Nde diciembre.
+Dialogue: 0,0:00:31.54,0:00:33.64,Marca,,0,0,0,,{\fad(60,40)}¿Qué noticia te ha\Nsorprendido más?
+Dialogue: 0,0:00:33.66,0:00:34.25,Marca,,0,0,0,,{\fad(60,40)}Te leo.

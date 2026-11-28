@@ -1,0 +1,12 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+¿Qué nota tiene GTA 6? Depende de a quién preguntes. <break time="0.4s" />
+
+La prensa le da un 99 en Metacritic, con unas 150 críticas. Es la nota más alta de la web, empatado con Zelda: Ocarina of Time. <break time="0.4s" />
+
+En OpenCritic, otra web que reúne críticas, también tiene un 99. <break time="0.4s" />
+
+Pero la nota de los usuarios en Metacritic es mucho más baja: ronda el 5,6 sobre 10. <break time="0.4s" />
+
+¿Y tú qué nota le pones? Te leo. <break time="0.4s" />

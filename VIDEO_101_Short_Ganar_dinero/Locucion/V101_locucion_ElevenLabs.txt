@@ -1,0 +1,14 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+¿Cómo se gana dinero al empezar GTA 6? Esto es lo que recomiendan las guías. <break time="0.4s" />
+
+Uno: asaltar las operaciones ilegales que salen en el mapa y vender lo que consigues. <break time="0.4s" />
+
+Dos: robar coches y vendérselos a Moses, un comprador del juego. <break time="0.4s" />
+
+Tres: las inmersiones en busca de tesoros con Kenton, sin tiroteos. <break time="0.4s" />
+
+Los golpes grandes, los que de verdad dan dinero, llegan más adelante en la historia. <break time="0.4s" />
+
+¿Cuál es tu forma favorita de ganar dinero? Te leo. <break time="0.4s" />

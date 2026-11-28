@@ -100,6 +100,46 @@
   "carpeta": "VIDEO_10_Short_Primer_Secreto"
  },
  {
+  "id": "V100",
+  "titulo": "¿Qué nota tiene GTA 6? Críticos vs jugadores",
+  "formato": "short",
+  "modo": "final",
+  "dur": 28.19,
+  "out": "VIDEO_100_Short_Nota_GTA6/Video_Final/V100_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_100_Short_Nota_GTA6"
+ },
+ {
+  "id": "V101",
+  "titulo": "Cómo ganar dinero rápido en GTA 6 (al principio)",
+  "formato": "short",
+  "modo": "final",
+  "dur": 30.49,
+  "out": "VIDEO_101_Short_Ganar_dinero/Video_Final/V101_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_101_Short_Ganar_dinero"
+ },
+ {
+  "id": "V102",
+  "titulo": "GTA 6 vs GTA 5: 4 diferencias que se ven",
+  "formato": "short",
+  "modo": "final",
+  "dur": 42.16,
+  "out": "VIDEO_102_Short_GTA6_vs_GTA5/Video_Final/V102_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_102_Short_GTA6_vs_GTA5"
+ },
+ {
+  "id": "V103",
+  "titulo": "Noticias de GTA 6: lo que ha pasado esta semana",
+  "formato": "short",
+  "modo": "final",
+  "dur": 34.56,
+  "out": "VIDEO_103_Short_Noticias_semana_1/Video_Final/V103_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_103_Short_Noticias_semana_1"
+ },
+ {
   "id": "V11",
   "titulo": "¿Cuándo sale GTA 6 en PC?",
   "formato": "short",
@@ -978,5 +1018,15 @@
   "out": "VIDEO_98_Short_Banda_sonora_Justice/Video_Final/V98_FINAL_1080x1920.mp4",
   "fecha": "",
   "carpeta": "VIDEO_98_Short_Banda_sonora_Justice"
+ },
+ {
+  "id": "V99",
+  "titulo": "¿Cuánto dura GTA 6? Las horas reales",
+  "formato": "short",
+  "modo": "final",
+  "dur": 26.25,
+  "out": "VIDEO_99_Short_Cuanto_dura/Video_Final/V99_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_99_Short_Cuanto_dura"
  }
 ]

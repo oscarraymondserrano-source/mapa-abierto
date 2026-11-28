@@ -1,0 +1,26 @@
+[Script Info]
+Title: V100 subtítulos Mapa Abierto
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Marca,Inter Display,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:01.70,Marca,,0,0,0,,{\fad(60,40)}¿Qué nota tiene GTA 6?
+Dialogue: 0,0:00:01.72,0:00:03.83,Marca,,0,0,0,,{\fad(60,40)}Depende de a\Nquién preguntes.
+Dialogue: 0,0:00:04.20,0:00:06.14,Marca,,0,0,0,,{\fad(60,40)}La prensa le\Nda un {\c&H33D6FF&}99{\c&HFFFFFF&} en
+Dialogue: 0,0:00:06.16,0:00:08.80,Marca,,0,0,0,,{\fad(60,40)}Metacritic, con\Nunas 150 críticas.
+Dialogue: 0,0:00:08.82,0:00:12.57,Marca,,0,0,0,,{\fad(60,40)}Es la nota más alta de la\Nweb, empatado con Zelda:
+Dialogue: 0,0:00:12.59,0:00:13.97,Marca,,0,0,0,,{\fad(60,40)}Ocarina of Time.
+Dialogue: 0,0:00:14.34,0:00:16.73,Marca,,0,0,0,,{\fad(60,40)}En OpenCritic,\Notra web que reúne
+Dialogue: 0,0:00:16.75,0:00:18.95,Marca,,0,0,0,,{\fad(60,40)}críticas, también\Ntiene un 99.
+Dialogue: 0,0:00:19.32,0:00:21.51,Marca,,0,0,0,,{\fad(60,40)}Pero la nota de\Nlos usuarios en
+Dialogue: 0,0:00:21.53,0:00:23.59,Marca,,0,0,0,,{\fad(60,40)}Metacritic es\Nmucho más baja:
+Dialogue: 0,0:00:23.61,0:00:25.22,Marca,,0,0,0,,{\fad(60,40)}ronda el 5,6 sobre 10.
+Dialogue: 0,0:00:25.59,0:00:27.87,Marca,,0,0,0,,{\fad(60,40)}¿Y tú qué nota le pones?\NTe leo.

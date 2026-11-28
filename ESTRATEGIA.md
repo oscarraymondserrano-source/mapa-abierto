@@ -243,5 +243,8 @@ Ver el bloque en la respuesta del 20/11 y, una vez aprobado, en la propia tarea 
 | 28/11/2026 | V98 "La banda sonora de GTA 6 sale el 11 de diciembre" (NOTICIAS) → 01/12 13:30 | Novedad oficial (web de Rockstar, GamingBolt, Inven Global). Sin audio de Justice |
 | 28/11/2026 | Tarea ejecutada con retraso (programación a las 18:41) por un reinicio de la sesión | Todo lo programado es para días posteriores; nada se perdió |
 | 28/11/2026 | Frenazo: NO salta | Visualizaciones diarias 25/11 = 3.768 (sube desde 2.775 el 24/11); sin cifras nuevas por vídeo |
+| 28/11/2026 | Shorts antiguos a BORRADOR (no borrados): "Grassrivers" (29/11 10:00), "Metacritic reseñas falsas" (30/11 13:30), "Quiz: ¿qué zona…?" (01/12 10:00) | Aprobado por el propietario: cambiar Shorts viejos por preguntas y noticias. Datos: South Park (solo gráficos) 8 visualizaciones, quiz 122–354, zonas 128 frente a 900–1.400 de preguntas y noticias |
+| 28/11/2026 | Nuevos: V99 "¿Cuánto dura GTA 6?" → 29/11 10:00; V103 "Noticias de la semana" → 30/11 13:30; V100 "¿Qué nota tiene GTA 6?" → 01/12 10:00; V101 "Ganar dinero" → 01/12 16:00; V102 "GTA 6 vs GTA 5" → 01/12 18:00 | Preguntas de búsqueda alta y serie NOTICIAS (lunes), cada dato en 2+ fuentes |
+| 28/11/2026 | Se mantienen: "Lucia Caminos" (30/11 10:00) y "Personajes de la música" (29/11 16:00) | Personajes y Lucia rinden bien (956–1.039) |
 
 Fuentes de requisitos: [Ayuda de YouTube · Programa de Socios](https://support.google.com/youtube/answer/72851), [Programa de Socios ampliado](https://support.google.com/youtube/answer/13429240), [Cambios en el Programa de Socios](https://support.google.com/youtube/answer/12843009).

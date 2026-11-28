@@ -1,0 +1,29 @@
+[Script Info]
+Title: V101 subtítulos Mapa Abierto
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Marca,Inter Display,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:02.53,Marca,,0,0,0,,{\fad(60,40)}¿Cómo se gana dinero\Nal empezar GTA 6?
+Dialogue: 0,0:00:02.55,0:00:04.97,Marca,,0,0,0,,{\fad(60,40)}Esto es lo que\Nrecomiendan las guías.
+Dialogue: 0,0:00:05.34,0:00:05.82,Marca,,0,0,0,,{\fad(60,40)}Uno:
+Dialogue: 0,0:00:05.84,0:00:08.69,Marca,,0,0,0,,{\fad(60,40)}asaltar las operaciones\Nilegales que salen
+Dialogue: 0,0:00:08.71,0:00:11.25,Marca,,0,0,0,,{\fad(60,40)}en el mapa y vender\Nlo que consigues.
+Dialogue: 0,0:00:11.62,0:00:12.11,Marca,,0,0,0,,{\fad(60,40)}Dos:
+Dialogue: 0,0:00:12.13,0:00:14.14,Marca,,0,0,0,,{\fad(60,40)}robar coches y\Nvendérselos a
+Dialogue: 0,0:00:14.16,0:00:16.30,Marca,,0,0,0,,{\fad(60,40)}Moses, un comprador\Ndel juego.
+Dialogue: 0,0:00:16.67,0:00:17.20,Marca,,0,0,0,,{\fad(60,40)}Tres:
+Dialogue: 0,0:00:17.22,0:00:19.62,Marca,,0,0,0,,{\fad(60,40)}las inmersiones en\Nbusca de tesoros
+Dialogue: 0,0:00:19.64,0:00:21.42,Marca,,0,0,0,,{\fad(60,40)}con Kenton,\Nsin tiroteos.
+Dialogue: 0,0:00:21.79,0:00:24.24,Marca,,0,0,0,,{\fad(60,40)}Los golpes grandes,\Nlos que de verdad dan
+Dialogue: 0,0:00:24.26,0:00:26.83,Marca,,0,0,0,,{\fad(60,40)}dinero, llegan más\Nadelante en la historia.
+Dialogue: 0,0:00:27.20,0:00:29.60,Marca,,0,0,0,,{\fad(60,40)}¿Cuál es tu forma\Nfavorita de ganar dinero?
+Dialogue: 0,0:00:29.62,0:00:30.17,Marca,,0,0,0,,{\fad(60,40)}Te leo.

@@ -1,0 +1,12 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+¿Cuánto dura GTA 6? Prepárate, porque va para largo. <break time="0.4s" />
+
+Rob Nelson, de Rockstar North, contó que a él le llevó unas 80 HORAS la historia con algo de contenido opcional. <break time="0.4s" />
+
+Si vas solo a la historia, las guías calculan entre 50 y 70 horas, con unas 90 misiones. <break time="0.4s" />
+
+Y si quieres hacerlo todo, mucho más. Rockstar no ha dado una cifra oficial. <break time="0.4s" />
+
+¿Cuántas horas llevas tú? Te leo. <break time="0.4s" />

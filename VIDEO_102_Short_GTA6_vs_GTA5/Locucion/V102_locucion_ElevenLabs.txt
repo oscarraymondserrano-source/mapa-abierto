@@ -1,0 +1,14 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+GTA 6 contra GTA 5. Cuatro diferencias que se notan desde el primer minuto. <break time="0.4s" />
+
+Uno: protagonistas. GTA 5 tenía tres. GTA 6 tiene dos, Jason y Lucia. <break time="0.4s" />
+
+Dos: la policía. En GTA 5 el máximo eran cinco estrellas. En GTA 6 vuelven las seis. <break time="0.4s" />
+
+Tres: el lugar. GTA 5 era Los Santos, inspirado en California. GTA 6 es Leonida, inspirado en Florida. <break time="0.4s" />
+
+Cuatro: las consolas. GTA 6 solo está en PS5 y Xbox Series, sin PC por ahora. <break time="0.4s" />
+
+¿Cuál te gusta más? Comenta. <break time="0.4s" />
