@@ -958,5 +958,25 @@
   "out": "VIDEO_96_Short_60_fps/Video_Final/V96_FINAL_1080x1920.mp4",
   "fecha": "",
   "carpeta": "VIDEO_96_Short_60_fps"
+ },
+ {
+  "id": "V97",
+  "titulo": "GTA 6 ingresó 3.790 millones en su primer día",
+  "formato": "short",
+  "modo": "final",
+  "dur": 38.03,
+  "out": "VIDEO_97_Short_Record_ventas/Video_Final/V97_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_97_Short_Record_ventas"
+ },
+ {
+  "id": "V98",
+  "titulo": "La banda sonora de GTA 6 sale el 11 de diciembre",
+  "formato": "short",
+  "modo": "final",
+  "dur": 25.21,
+  "out": "VIDEO_98_Short_Banda_sonora_Justice/Video_Final/V98_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_98_Short_Banda_sonora_Justice"
  }
 ]

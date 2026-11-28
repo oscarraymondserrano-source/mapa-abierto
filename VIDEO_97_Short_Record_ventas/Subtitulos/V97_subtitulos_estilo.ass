@@ -1,0 +1,30 @@
+[Script Info]
+Title: V97 subtítulos Mapa Abierto
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Marca,Inter Display,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:02.33,Marca,,0,0,0,,{\fad(60,40)}GTA 6 acaba de\Nbatir el récord de
+Dialogue: 0,0:00:02.35,0:00:04.70,Marca,,0,0,0,,{\fad(60,40)}ventas de todo\Nel entretenimiento.
+Dialogue: 0,0:00:04.72,0:00:05.82,Marca,,0,0,0,,{\fad(60,40)}Y no por poco.
+Dialogue: 0,0:00:06.19,0:00:09.35,Marca,,0,0,0,,{\fad(60,40)}Según Take-Two, la\Ndueña de Rockstar,
+Dialogue: 0,0:00:09.37,0:00:13.53,Marca,,0,0,0,,{\fad(60,40)}vendió {\c&H33D6FF&}3.790{\c&HFFFFFF&} {\c&H33D6FF&}millones{\c&HFFFFFF&} {\c&H33D6FF&}de{\c&HFFFFFF&}\N{\c&H33D6FF&}dólares{\c&HFFFFFF&} en su primer día.
+Dialogue: 0,0:00:13.90,0:00:16.36,Marca,,0,0,0,,{\fad(60,40)}La compañía dice que\Nes el mayor estreno
+Dialogue: 0,0:00:16.38,0:00:18.56,Marca,,0,0,0,,{\fad(60,40)}de la historia del\Nentretenimiento,
+Dialogue: 0,0:00:18.58,0:00:19.86,Marca,,0,0,0,,{\fad(60,40)}en cualquier medio:
+Dialogue: 0,0:00:19.88,0:00:21.60,Marca,,0,0,0,,{\fad(60,40)}juegos, películas\No música.
+Dialogue: 0,0:00:21.97,0:00:24.34,Marca,,0,0,0,,{\fad(60,40)}Y antes de salir\Nya llevaba {\c&H33D6FF&}32,5{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.36,0:00:26.46,Marca,,0,0,0,,{\fad(60,40)}{\c&H33D6FF&}millones{\c&HFFFFFF&} de\Ncopias vendidas.
+Dialogue: 0,0:00:26.83,0:00:28.07,Marca,,0,0,0,,{\fad(60,40)}Para comparar:
+Dialogue: 0,0:00:28.09,0:00:31.45,Marca,,0,0,0,,{\fad(60,40)}GTA 5 hizo unos 815\Nmillones en sus primeras
+Dialogue: 0,0:00:31.47,0:00:35.03,Marca,,0,0,0,,{\fad(60,40)}24 horas, el récord hasta\Nahora según Guinness.
+Dialogue: 0,0:00:35.40,0:00:37.16,Marca,,0,0,0,,{\fad(60,40)}¿Tú lo compraste\Nel primer día?
+Dialogue: 0,0:00:37.18,0:00:37.71,Marca,,0,0,0,,{\fad(60,40)}Te leo.

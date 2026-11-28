@@ -1,0 +1,12 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+La música original de GTA 6 sale en disco. Y ya tiene fecha. <break time="0.4s" />
+
+La compone Justice, el dúo francés de música electrónica. Sale el 11 de diciembre. <break time="0.4s" />
+
+Tendrá 30 temas, más extras digitales, en plataformas de música, en CD y en vinilo. <break time="0.4s" />
+
+Y ya hay un adelanto: Pusher, con el productor Gesaffelstein. <break time="0.4s" />
+
+¿Qué te parece la música de GTA 6? Comenta. <break time="0.4s" />

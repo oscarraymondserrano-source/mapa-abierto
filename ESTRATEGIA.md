@@ -239,5 +239,9 @@ Ver el bloque en la respuesta del 20/11 y, una vez aprobado, en la propia tarea 
 | 27/11/2026 | V95 "¿Hay trucos en GTA 6?" → 30/11 16:00; V96 "¿GTA 6 va a 60 fps?" → 30/11 18:00 | Ideas 5 y 13 de la sección b (búsqueda alta), datos en 3+ fuentes. Calendario completo hasta el 30/11 |
 | 27/11/2026 | Frenazo: NO salta | Mediana a 24 h: 23/11 = 927, 24/11 = 552 (~58 % de la semana previa; umbral 40 %). Visualizaciones diarias 24/11 = 2.775 |
 | 27/11/2026 | Observación: los QUIZ y MITO rinden menos (253–450) que preguntas de búsqueda y LA COMUNIDAD (900–1.014) | Priorizar búsquedas y LA COMUNIDAD; revisar en la revisión semanal del domingo |
+| 28/11/2026 | V97 "GTA 6 ingresó 3.790 millones en su primer día" (NOTICIAS) → 29/11 13:30; "Quiz: ¿qué zona de GTA 6 es esta?" movido de 29/11 13:30 → 01/12 10:00 | Novedad oficial (nota de Take-Two del 20/11, también ante la SEC; Fox Business; Guinness para GTA V). El quiz era lo menos prioritario (los quiz rinden menos) |
+| 28/11/2026 | V98 "La banda sonora de GTA 6 sale el 11 de diciembre" (NOTICIAS) → 01/12 13:30 | Novedad oficial (web de Rockstar, GamingBolt, Inven Global). Sin audio de Justice |
+| 28/11/2026 | Tarea ejecutada con retraso (programación a las 18:41) por un reinicio de la sesión | Todo lo programado es para días posteriores; nada se perdió |
+| 28/11/2026 | Frenazo: NO salta | Visualizaciones diarias 25/11 = 3.768 (sube desde 2.775 el 24/11); sin cifras nuevas por vídeo |
 
 Fuentes de requisitos: [Ayuda de YouTube · Programa de Socios](https://support.google.com/youtube/answer/72851), [Programa de Socios ampliado](https://support.google.com/youtube/answer/13429240), [Cambios en el Programa de Socios](https://support.google.com/youtube/answer/12843009).

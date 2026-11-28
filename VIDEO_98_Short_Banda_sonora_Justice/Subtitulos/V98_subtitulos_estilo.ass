@@ -1,0 +1,25 @@
+[Script Info]
+Title: V98 subtítulos Mapa Abierto
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Marca,Inter Display,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:03.19,Marca,,0,0,0,,{\fad(60,40)}La música original de\NGTA 6 sale en disco.
+Dialogue: 0,0:00:03.21,0:00:04.64,Marca,,0,0,0,,{\fad(60,40)}Y ya tiene fecha.
+Dialogue: 0,0:00:05.00,0:00:06.87,Marca,,0,0,0,,{\fad(60,40)}La compone\NJustice, el dúo
+Dialogue: 0,0:00:06.89,0:00:09.01,Marca,,0,0,0,,{\fad(60,40)}francés de\Nmúsica electrónica.
+Dialogue: 0,0:00:09.03,0:00:10.77,Marca,,0,0,0,,{\fad(60,40)}Sale el 11 de diciembre.
+Dialogue: 0,0:00:11.14,0:00:14.06,Marca,,0,0,0,,{\fad(60,40)}Tendrá 30 temas, más\Nextras digitales, en
+Dialogue: 0,0:00:14.08,0:00:17.00,Marca,,0,0,0,,{\fad(60,40)}plataformas de música,\Nen CD y en vinilo.
+Dialogue: 0,0:00:17.37,0:00:18.84,Marca,,0,0,0,,{\fad(60,40)}Y ya hay un adelanto:
+Dialogue: 0,0:00:18.86,0:00:21.39,Marca,,0,0,0,,{\fad(60,40)}Pusher, con el\Nproductor Gesaffelstein.
+Dialogue: 0,0:00:21.76,0:00:24.13,Marca,,0,0,0,,{\fad(60,40)}¿Qué te parece la\Nmúsica de GTA 6?
+Dialogue: 0,0:00:24.15,0:00:24.89,Marca,,0,0,0,,{\fad(60,40)}Comenta.

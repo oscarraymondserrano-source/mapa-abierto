@@ -1,0 +1,14 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+GTA 6 acaba de batir el récord de ventas de todo el entretenimiento. Y no por poco. <break time="0.4s" />
+
+Según Take-Two, la dueña de Rockstar, vendió 3.790 MILLONES DE DÓLARES en su primer día. <break time="0.4s" />
+
+La compañía dice que es el mayor estreno de la historia del entretenimiento, en cualquier medio: juegos, películas o música. <break time="0.4s" />
+
+Y antes de salir ya llevaba 32,5 MILLONES de copias vendidas. <break time="0.4s" />
+
+Para comparar: GTA 5 hizo unos 815 millones en sus primeras 24 horas, el récord hasta ahora según Guinness. <break time="0.4s" />
+
+¿Tú lo compraste el primer día? Te leo. <break time="0.4s" />
