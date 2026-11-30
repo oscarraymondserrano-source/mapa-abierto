@@ -1,0 +1,14 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+GTA 6 ha hecho historia también en los directos. Y por mucho. <break time="0.4s" />
+
+En su primera semana se vieron unos 420 MILLONES DE HORAS de directos de GTA 6, según Streams Charts. <break time="0.4s" />
+
+Casi el triple del récord anterior, que tenía la beta de Valorant desde 2020. <break time="0.4s" />
+
+El día del estreno llegó a casi OCHO MILLONES de personas viéndolo a la vez, sumando Twitch, YouTube y Kick. <break time="0.4s" />
+
+Y más de mil canales batieron su propio récord de espectadores con el juego. <break time="0.4s" />
+
+¿Lo viste en directo o jugando? Y si te gustan estos datos, suscríbete. <break time="0.4s" />

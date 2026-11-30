@@ -1,0 +1,30 @@
+[Script Info]
+Title: V105 subtítulos Mapa Abierto
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Marca,Inter Display,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:01.42,Marca,,0,0,0,,{\fad(60,40)}¿De qué va GTA 6?
+Dialogue: 0,0:00:01.44,0:00:03.88,Marca,,0,0,0,,{\fad(60,40)}Te lo cuento sin\Nun solo spoiler.
+Dialogue: 0,0:00:04.25,0:00:07.49,Marca,,0,0,0,,{\fad(60,40)}Jason y Lucia saben que\Nlo tienen todo en contra.
+Dialogue: 0,0:00:07.51,0:00:09.70,Marca,,0,0,0,,{\fad(60,40)}Un golpe fácil\Nsale mal y acaban
+Dialogue: 0,0:00:09.72,0:00:11.98,Marca,,0,0,0,,{\fad(60,40)}en el lado más\Noscuro de Leonida.
+Dialogue: 0,0:00:12.35,0:00:14.65,Marca,,0,0,0,,{\fad(60,40)}Jason se crio entre\Nestafadores, pasó
+Dialogue: 0,0:00:14.67,0:00:16.91,Marca,,0,0,0,,{\fad(60,40)}por el ejército y\Nahora trabaja para
+Dialogue: 0,0:00:16.93,0:00:18.56,Marca,,0,0,0,,{\fad(60,40)}traficantes en los Cayos.
+Dialogue: 0,0:00:18.93,0:00:21.33,Marca,,0,0,0,,{\fad(60,40)}Lucia acaba de salir\Nde la cárcel y quiere
+Dialogue: 0,0:00:21.35,0:00:23.28,Marca,,0,0,0,,{\fad(60,40)}la buena vida que\Nsu madre soñaba
+Dialogue: 0,0:00:23.30,0:00:24.49,Marca,,0,0,0,,{\fad(60,40)}desde Liberty City.
+Dialogue: 0,0:00:24.86,0:00:26.93,Marca,,0,0,0,,{\fad(60,40)}Y conocerse puede\Nser lo mejor…
+Dialogue: 0,0:00:26.95,0:00:28.83,Marca,,0,0,0,,{\fad(60,40)}o lo peor que\Nles ha pasado.
+Dialogue: 0,0:00:28.85,0:00:30.62,Marca,,0,0,0,,{\fad(60,40)}Es lo que\Ncuenta Rockstar.
+Dialogue: 0,0:00:30.99,0:00:33.85,Marca,,0,0,0,,{\fad(60,40)}¿Con quién te quedas,\NJason o Lucia?
+Dialogue: 0,0:00:33.87,0:00:36.58,Marca,,0,0,0,,{\fad(60,40)}Y suscríbete si\Nquieres más GTA 6.

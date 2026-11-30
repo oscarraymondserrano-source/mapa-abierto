@@ -1,0 +1,30 @@
+[Script Info]
+Title: V107 subtítulos Mapa Abierto
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Marca,Inter Display,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:03.40,Marca,,0,0,0,,{\fad(60,40)}Estos son los socios\Nde Jason en GTA 6.
+Dialogue: 0,0:00:03.42,0:00:05.36,Marca,,0,0,0,,{\fad(60,40)}Primero, Brian Heder.
+Dialogue: 0,0:00:05.73,0:00:07.69,Marca,,0,0,0,,{\fad(60,40)}Un traficante de\Nla época dorada
+Dialogue: 0,0:00:07.71,0:00:09.51,Marca,,0,0,0,,{\fad(60,40)}del contrabando\Nen los Cayos.
+Dialogue: 0,0:00:09.53,0:00:11.88,Marca,,0,0,0,,{\fad(60,40)}Aún mueve mercancía\Ndesde su astillero,
+Dialogue: 0,0:00:11.90,0:00:13.59,Marca,,0,0,0,,{\fad(60,40)}con su tercera\Nmujer, Lori.
+Dialogue: 0,0:00:13.96,0:00:16.16,Marca,,0,0,0,,{\fad(60,40)}Deja que Jason viva\Ngratis en una de
+Dialogue: 0,0:00:16.18,0:00:18.54,Marca,,0,0,0,,{\fad(60,40)}sus casas… a cambio\Nde que le ayude con
+Dialogue: 0,0:00:18.56,0:00:19.65,Marca,,0,0,0,,{\fad(60,40)}las extorsiones.
+Dialogue: 0,0:00:20.02,0:00:22.02,Marca,,0,0,0,,{\fad(60,40)}Y este es Cal\NHampton, amigo
+Dialogue: 0,0:00:22.04,0:00:23.91,Marca,,0,0,0,,{\fad(60,40)}de Jason y\Nsocio de Brian.
+Dialogue: 0,0:00:24.28,0:00:26.64,Marca,,0,0,0,,{\fad(60,40)}Prefiere quedarse en\Ncasa, escuchando las
+Dialogue: 0,0:00:26.66,0:00:28.87,Marca,,0,0,0,,{\fad(60,40)}comunicaciones de la\NGuardia Costera e
+Dialogue: 0,0:00:28.89,0:00:31.35,Marca,,0,0,0,,{\fad(60,40)}investigando cosas\Nsospechosas en internet.
+Dialogue: 0,0:00:31.72,0:00:33.66,Marca,,0,0,0,,{\fad(60,40)}¿Con cuál te quedas?\NComenta.
+Dialogue: 0,0:00:33.68,0:00:35.85,Marca,,0,0,0,,{\fad(60,40)}Y suscríbete para\Nmás personajes.

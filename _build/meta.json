@@ -140,6 +140,46 @@
   "carpeta": "VIDEO_103_Short_Noticias_semana_1"
  },
  {
+  "id": "V104",
+  "titulo": "GTA 6 rompe el récord de directos: 420 millones de horas",
+  "formato": "short",
+  "modo": "final",
+  "dur": 35.19,
+  "out": "VIDEO_104_Short_Record_streaming/Video_Final/V104_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_104_Short_Record_streaming"
+ },
+ {
+  "id": "V105",
+  "titulo": "La historia de GTA 6 sin spoilers",
+  "formato": "short",
+  "modo": "final",
+  "dur": 36.9,
+  "out": "VIDEO_105_Short_Historia_sin_spoilers/Video_Final/V105_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_105_Short_Historia_sin_spoilers"
+ },
+ {
+  "id": "V106",
+  "titulo": "¿Quién es Raul Bautista en GTA 6?",
+  "formato": "short",
+  "modo": "final",
+  "dur": 22.03,
+  "out": "VIDEO_106_Short_Raul_Bautista/Video_Final/V106_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_106_Short_Raul_Bautista"
+ },
+ {
+  "id": "V107",
+  "titulo": "Brian y Cal: los socios de Jason en GTA 6",
+  "formato": "short",
+  "modo": "final",
+  "dur": 36.17,
+  "out": "VIDEO_107_Short_Brian_y_Cal/Video_Final/V107_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_107_Short_Brian_y_Cal"
+ },
+ {
   "id": "V11",
   "titulo": "¿Cuándo sale GTA 6 en PC?",
   "formato": "short",

@@ -1,0 +1,10 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+Este es Raul Bautista, uno de los personajes de GTA 6. Esto es lo que cuenta Rockstar de él. <break time="0.4s" />
+
+Es un atracador de bancos con mucha experiencia. <break time="0.4s" />
+
+Y siempre está buscando talento: gente dispuesta a arriesgarse para conseguir los mayores botines. <break time="0.4s" />
+
+¿Te fiarías de él para un golpe? Comenta. Y suscríbete para conocer al resto. <break time="0.4s" />

@@ -246,5 +246,19 @@ Ver el bloque en la respuesta del 20/11 y, una vez aprobado, en la propia tarea 
 | 28/11/2026 | Shorts antiguos a BORRADOR (no borrados): "Grassrivers" (29/11 10:00), "Metacritic reseñas falsas" (30/11 13:30), "Quiz: ¿qué zona…?" (01/12 10:00) | Aprobado por el propietario: cambiar Shorts viejos por preguntas y noticias. Datos: South Park (solo gráficos) 8 visualizaciones, quiz 122–354, zonas 128 frente a 900–1.400 de preguntas y noticias |
 | 28/11/2026 | Nuevos: V99 "¿Cuánto dura GTA 6?" → 29/11 10:00; V103 "Noticias de la semana" → 30/11 13:30; V100 "¿Qué nota tiene GTA 6?" → 01/12 10:00; V101 "Ganar dinero" → 01/12 16:00; V102 "GTA 6 vs GTA 5" → 01/12 18:00 | Preguntas de búsqueda alta y serie NOTICIAS (lunes), cada dato en 2+ fuentes |
 | 28/11/2026 | Se mantienen: "Lucia Caminos" (30/11 10:00) y "Personajes de la música" (29/11 16:00) | Personajes y Lucia rinden bien (956–1.039) |
+| 29/11/2026 | Revisión semanal (ver "Revisiones semanales") | Formato fijo de la sección h |
+| 29/11/2026 | Llamada a suscribirse en el cierre de los Shorts nuevos (V104–V107) | KPI suscriptores por 1.000 visualizaciones ≈ 0,39 (< 0,5) |
+| 30/11/2026 | V104 "Récord de directos" → 02/12 13:30; V105 "Historia sin spoilers" → 02/12 18:00 (montados el 29/11, programados hoy tras un reinicio de la sesión); V106 "Raul Bautista" → 02/12 10:00; V107 "Brian y Cal" → 02/12 16:00 | LA COMUNIDAD + personajes con capturas oficiales (los personajes rinden 950–1.060) |
 
 Fuentes de requisitos: [Ayuda de YouTube · Programa de Socios](https://support.google.com/youtube/answer/72851), [Programa de Socios ampliado](https://support.google.com/youtube/answer/13429240), [Cambios en el Programa de Socios](https://support.google.com/youtube/answer/12843009).
+
+
+## Revisiones semanales
+
+### Semana 22–28/11/2026 (datos de Metricool hasta el 26/11)
+1. **Cifras:** suscriptores 33 → 40 (+7). Visualizaciones 21–25/11: 18.116 (3.904 · 3.549 · 4.120 · 2.775 · 3.768). Largo del Extended Look (l1F78rTsfu8): 5 visualizaciones; largos en pausa. 22 Shorts con datos (22–26/11).
+2. **Mejores:** "¿GTA 6 está en español?" 1.404 (búsqueda alta + respuesta directa) · "Rubius vio GTA 6 en Rockstar North" 1.064 (LA COMUNIDAD, nombre buscado) · "¿Lucia es la primera mujer jugable?" 1.039 (personaje + dato). **Peores:** "GTA 6 apareció en South Park" 8 (solo gráficos, sin juego) · "Quiz: años esperando GTA 6" 122 · "Así es Port Gellhorn" 128 (zona sin búsqueda).
+3. **Experimentos:** E1 (título pregunta/afirmación) sin variantes suficientes: casi todos los títulos fueron pregunta. Decisión: la semana que viene, alternar en los Shorts de búsqueda.
+4. **KPIs:** mediana por Short ≈ 800 (objetivo ≥ 600: OK). Suscriptores por 1.000 visualizaciones ≈ 0,39 (< 0,5: **fuera**) → llamada a suscribirse en el cierre y series reconocibles (LA COMUNIDAD, PERSONAJES, NOTICIAS). Short a 6 h, porcentaje visto y comentarios: sin datos (falta la API de YouTube / Studio).
+5. **Plan:** 4 Shorts al día centrados en preguntas con búsqueda, noticias verificadas, personajes y LA COMUNIDAD; nada de quiz ni Shorts solo con gráficos; NOTICIAS cada lunes.
+6. **Del propietario:** clave gratuita de la API de YouTube; tareas de YouTube Studio (listas, pantallas finales, Ganar dinero).

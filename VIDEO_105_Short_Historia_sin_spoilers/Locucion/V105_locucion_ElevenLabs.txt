@@ -1,0 +1,14 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+¿De qué va GTA 6? Te lo cuento sin un solo spoiler. <break time="0.4s" />
+
+Jason y Lucia saben que lo tienen todo en contra. Un golpe fácil sale mal y acaban en el lado más oscuro de Leonida. <break time="0.4s" />
+
+Jason se crio entre estafadores, pasó por el ejército y ahora trabaja para traficantes en los Cayos. <break time="0.4s" />
+
+Lucia acaba de salir de la cárcel y quiere la buena vida que su madre soñaba desde Liberty City. <break time="0.4s" />
+
+Y conocerse puede ser lo mejor… o lo peor que les ha pasado. Es lo que cuenta Rockstar. <break time="0.4s" />
+
+¿Con quién te quedas, Jason o Lucia? Y suscríbete si quieres más GTA 6. <break time="0.4s" />
