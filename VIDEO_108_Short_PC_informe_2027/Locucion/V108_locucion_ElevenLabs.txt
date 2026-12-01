@@ -1,0 +1,12 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+GTA 6 en PC a principios de 2027. Eso dice un informe. Pero ojo con el matiz. <break time="0.4s" />
+
+El medio GamesBeat asegura, con cuatro fuentes del sector, que Rockstar apunta al primer trimestre de 2027. <break time="0.4s" />
+
+Pero Rockstar no lo ha confirmado. Ni fecha, ni tienda, ni anuncio de versión para PC. <break time="0.4s" />
+
+Hoy, GTA 6 sigue siendo solo de PS5 y Xbox Series. <break time="0.4s" />
+
+¿Esperarás al PC? Comenta, y suscríbete para enterarte cuando sea oficial. <break time="0.4s" />

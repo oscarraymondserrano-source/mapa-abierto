@@ -180,6 +180,26 @@
   "carpeta": "VIDEO_107_Short_Brian_y_Cal"
  },
  {
+  "id": "V108",
+  "titulo": "GTA 6 en PC: lo que dice el último informe",
+  "formato": "short",
+  "modo": "final",
+  "dur": 31.86,
+  "out": "VIDEO_108_Short_PC_informe_2027/Video_Final/V108_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_108_Short_PC_informe_2027"
+ },
+ {
+  "id": "V109",
+  "titulo": "¿Leonida es Florida? Así se parecen",
+  "formato": "short",
+  "modo": "final",
+  "dur": 26.21,
+  "out": "VIDEO_109_Short_Leonida_Florida/Video_Final/V109_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_109_Short_Leonida_Florida"
+ },
+ {
   "id": "V11",
   "titulo": "¿Cuándo sale GTA 6 en PC?",
   "formato": "short",
@@ -188,6 +208,16 @@
   "out": "VIDEO_11_Short_GTA6_en_PC/Video_Final/V11_FINAL_1080x1920.mp4",
   "fecha": "Miércoles 18/11/2026 · 11:00",
   "carpeta": "VIDEO_11_Short_GTA6_en_PC"
+ },
+ {
+  "id": "V110",
+  "titulo": "¿Quién fue el streamer más visto de GTA 6?",
+  "formato": "short",
+  "modo": "final",
+  "dur": 23.92,
+  "out": "VIDEO_110_Short_Streamer_mas_visto/Video_Final/V110_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_110_Short_Streamer_mas_visto"
  },
  {
   "id": "V12",

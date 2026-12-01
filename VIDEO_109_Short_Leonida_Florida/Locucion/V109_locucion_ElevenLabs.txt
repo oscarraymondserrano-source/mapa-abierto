@@ -1,0 +1,14 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+¿GTA 6 pasa en Florida? Casi. <break time="0.4s" />
+
+Leonida es la versión de Florida que ha creado Rockstar. Y cada zona tiene su parecido. <break time="0.4s" />
+
+Vice City es su Miami. <break time="0.4s" />
+
+Los Cayos de Leonida son los Cayos de Florida, con islas unidas por puentes sobre el mar. <break time="0.4s" />
+
+Y Grassrivers son los Everglades: pantanos, hidrodeslizadores y caimanes. <break time="0.4s" />
+
+¿Has estado en Florida? Comenta. Y suscríbete para más. <break time="0.4s" />

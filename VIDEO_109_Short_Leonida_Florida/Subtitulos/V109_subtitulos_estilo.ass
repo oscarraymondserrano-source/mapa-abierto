@@ -1,0 +1,26 @@
+[Script Info]
+Title: V109 subtítulos Mapa Abierto
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Marca,Inter Display,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:02.83,Marca,,0,0,0,,{\fad(60,40)}¿GTA 6 pasa en Florida?\NCasi.
+Dialogue: 0,0:00:03.20,0:00:04.71,Marca,,0,0,0,,{\fad(60,40)}Leonida es\Nla versión de
+Dialogue: 0,0:00:04.73,0:00:06.61,Marca,,0,0,0,,{\fad(60,40)}Florida que ha\Ncreado Rockstar.
+Dialogue: 0,0:00:06.63,0:00:08.47,Marca,,0,0,0,,{\fad(60,40)}Y cada zona tiene\Nsu parecido.
+Dialogue: 0,0:00:08.84,0:00:10.47,Marca,,0,0,0,,{\fad(60,40)}Vice City es su Miami.
+Dialogue: 0,0:00:10.84,0:00:13.61,Marca,,0,0,0,,{\fad(60,40)}Los Cayos de Leonida son\Nlos Cayos de Florida,
+Dialogue: 0,0:00:13.63,0:00:16.18,Marca,,0,0,0,,{\fad(60,40)}con islas unidas por\Npuentes sobre el mar.
+Dialogue: 0,0:00:16.55,0:00:18.89,Marca,,0,0,0,,{\fad(60,40)}Y Grassrivers son\Nlos Everglades:
+Dialogue: 0,0:00:18.91,0:00:20.87,Marca,,0,0,0,,{\fad(60,40)}pantanos,\Nhidrodeslizadores
+Dialogue: 0,0:00:20.89,0:00:21.83,Marca,,0,0,0,,{\fad(60,40)}y caimanes.
+Dialogue: 0,0:00:22.20,0:00:24.33,Marca,,0,0,0,,{\fad(60,40)}¿Has estado en Florida?\NComenta.
+Dialogue: 0,0:00:24.35,0:00:25.89,Marca,,0,0,0,,{\fad(60,40)}Y suscríbete para más.

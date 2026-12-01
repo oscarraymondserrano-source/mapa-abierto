@@ -249,6 +249,8 @@ Ver el bloque en la respuesta del 20/11 y, una vez aprobado, en la propia tarea 
 | 29/11/2026 | Revisión semanal (ver "Revisiones semanales") | Formato fijo de la sección h |
 | 29/11/2026 | Llamada a suscribirse en el cierre de los Shorts nuevos (V104–V107) | KPI suscriptores por 1.000 visualizaciones ≈ 0,39 (< 0,5) |
 | 30/11/2026 | V104 "Récord de directos" → 02/12 13:30; V105 "Historia sin spoilers" → 02/12 18:00 (montados el 29/11, programados hoy tras un reinicio de la sesión); V106 "Raul Bautista" → 02/12 10:00; V107 "Brian y Cal" → 02/12 16:00 | LA COMUNIDAD + personajes con capturas oficiales (los personajes rinden 950–1.060) |
+| 01/12/2026 | Señal de frenazo: "Cómo hacer stream de GTA 6" (28/11, Short antiguo solo con gráficos) se quedó en 11 visualizaciones; visualizaciones diarias 26–28/11 = 1.780 · 1.944 · 2.450 | Se aplica la sección e: el 03/12 salen 3 Shorts (10:00, 13:30, 18:00) en vez de 4. Sin aprobación (bajar ritmo) |
+| 01/12/2026 | V108 "GTA 6 en PC: lo que dice el último informe" → 03/12 10:00 (E1-B afirmación); V109 "¿Leonida es Florida?" → 03/12 13:30 (E1-A); V110 "¿Quién fue el streamer más visto de GTA 6?" → 03/12 18:00 (E1-A, LA COMUNIDAD) | Búsqueda de PC (el Short de PC del 28/11 hizo 918), Leonida y serie LA COMUNIDAD. Corregidos en revisión: plano de los Cayos (salía un pantano), rótulo largo y plano de un personaje sobre la frase del streamer |
 
 Fuentes de requisitos: [Ayuda de YouTube · Programa de Socios](https://support.google.com/youtube/answer/72851), [Programa de Socios ampliado](https://support.google.com/youtube/answer/13429240), [Cambios en el Programa de Socios](https://support.google.com/youtube/answer/12843009).
 

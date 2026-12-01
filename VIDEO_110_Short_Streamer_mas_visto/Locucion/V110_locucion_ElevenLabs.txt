@@ -1,0 +1,12 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+¿Quién fue el streamer más visto de GTA 6 en su primera semana? Probablemente no es quien piensas. <break time="0.4s" />
+
+Según Streams Charts, fue TheBurntPeanut. <break time="0.4s" />
+
+Sus directos sumaron 11,43 MILLONES DE HORAS vistas en esa semana. <break time="0.4s" />
+
+Y lo hizo sobre todo en YouTube, no en Twitch. <break time="0.4s" />
+
+¿A quién viste tú jugar? Comenta. Y suscríbete para más datos de la comunidad. <break time="0.4s" />

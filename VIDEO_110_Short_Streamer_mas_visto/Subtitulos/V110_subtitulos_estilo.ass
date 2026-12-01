@@ -1,0 +1,23 @@
+[Script Info]
+Title: V110 subtítulos Mapa Abierto
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Marca,Inter Display,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,80,80,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:02.12,Marca,,0,0,0,,{\fad(60,40)}¿Quién fue el\Nstreamer más visto
+Dialogue: 0,0:00:02.14,0:00:04.09,Marca,,0,0,0,,{\fad(60,40)}de GTA 6 en su\Nprimera semana?
+Dialogue: 0,0:00:04.11,0:00:06.29,Marca,,0,0,0,,{\fad(60,40)}Probablemente no\Nes quien piensas.
+Dialogue: 0,0:00:06.66,0:00:09.66,Marca,,0,0,0,,{\fad(60,40)}Según Streams Charts,\Nfue TheBurntPeanut.
+Dialogue: 0,0:00:10.03,0:00:12.89,Marca,,0,0,0,,{\fad(60,40)}Sus directos sumaron\N{\c&H33D6FF&}11,43{\c&HFFFFFF&} {\c&H33D6FF&}millones{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.91,0:00:15.40,Marca,,0,0,0,,{\fad(60,40)}{\c&H33D6FF&}de{\c&HFFFFFF&} {\c&H33D6FF&}horas{\c&HFFFFFF&} vistas\Nen esa semana.
+Dialogue: 0,0:00:15.77,0:00:18.41,Marca,,0,0,0,,{\fad(60,40)}Y lo hizo sobre todo en\NYouTube, no en Twitch.
+Dialogue: 0,0:00:18.78,0:00:20.87,Marca,,0,0,0,,{\fad(60,40)}¿A quién viste tú jugar?\NComenta.
+Dialogue: 0,0:00:20.89,0:00:23.60,Marca,,0,0,0,,{\fad(60,40)}Y suscríbete para más\Ndatos de la comunidad.
