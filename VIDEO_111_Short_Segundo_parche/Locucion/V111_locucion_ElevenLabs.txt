@@ -1,0 +1,14 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+GTA 6 ya tiene su segundo parche. Y es enorme. <break time="0.4s" />
+
+Salió el 30 de noviembre para PS5 y Xbox Series. Según las notas de Rockstar, trae 117 ARREGLOS, sin contenido nuevo. <break time="0.4s" />
+
+Corrige misiones que no te dejaban avanzar y otras que se quedaban atascadas. <break time="0.4s" />
+
+Y vuelve a intentar arreglar el clima, que el primer parche no terminó de solucionar. <break time="0.4s" />
+
+En Xbox corrige la tasa de imágenes al volver al juego, lo que, según varios medios, cierra un truco para pasar de 30 fps. <break time="0.4s" />
+
+¿Se te ha arreglado algo? Comenta, y suscríbete para el próximo parche. <break time="0.4s" />

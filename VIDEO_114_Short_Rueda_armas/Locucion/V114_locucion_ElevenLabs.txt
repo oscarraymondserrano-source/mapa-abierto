@@ -1,0 +1,12 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+¿Sabías que GTA 6 casi se queda sin rueda de armas? <break time="0.4s" />
+
+Según el periodista Jason Schreier, de Bloomberg, Rockstar pasó meses, si no años, probando alternativas. <break time="0.4s" />
+
+La idea: llevar menos armas encima, al estilo de Red Dead Redemption 2. <break time="0.4s" />
+
+Pero al final se quedaron con la rueda. Esta es la que se ve en el juego. <break time="0.4s" />
+
+¿Rueda o algo más realista? Comenta, y suscríbete para más curiosidades. <break time="0.4s" />

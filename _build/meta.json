@@ -220,6 +220,46 @@
   "carpeta": "VIDEO_110_Short_Streamer_mas_visto"
  },
  {
+  "id": "V111",
+  "titulo": "GTA 6 recibe su segundo parche: 117 arreglos",
+  "formato": "short",
+  "modo": "final",
+  "dur": 36.79,
+  "out": "VIDEO_111_Short_Segundo_parche/Video_Final/V111_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_111_Short_Segundo_parche"
+ },
+ {
+  "id": "V112",
+  "titulo": "¿Crecerá el mapa de GTA 6? Esto dice Rockstar",
+  "formato": "short",
+  "modo": "final",
+  "dur": 27.76,
+  "out": "VIDEO_112_Short_Expansion_mapa/Video_Final/V112_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_112_Short_Expansion_mapa"
+ },
+ {
+  "id": "V113",
+  "titulo": "En GTA 6 la gente reacciona si llevas un arma",
+  "formato": "short",
+  "modo": "final",
+  "dur": 24.89,
+  "out": "VIDEO_113_Short_Armas_a_la_vista/Video_Final/V113_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_113_Short_Armas_a_la_vista"
+ },
+ {
+  "id": "V114",
+  "titulo": "¿Por qué GTA 6 tiene rueda de armas?",
+  "formato": "short",
+  "modo": "final",
+  "dur": 26.87,
+  "out": "VIDEO_114_Short_Rueda_armas/Video_Final/V114_FINAL_1080x1920.mp4",
+  "fecha": "",
+  "carpeta": "VIDEO_114_Short_Rueda_armas"
+ },
+ {
   "id": "V12",
   "titulo": "Vice City vuelve: de 1986 a hoy",
   "formato": "short",

@@ -1,0 +1,12 @@
+# Pegar en ElevenLabs (modelo multilingüe). Las MAYÚSCULAS marcan énfasis; <break> son pausas.
+# Ajustes: Stability 45 · Similarity 80 · Style 20 · Speaker boost ON. Velocidad 1.05.
+
+¿Crecerá el mapa de GTA 6? Rockstar ha dejado una pista. <break time="0.4s" />
+
+Stephen Donkin, vicepresidente de diseño de Rockstar, contó a Kotaku que el mapa se hizo pensando a largo plazo. <break time="0.4s" />
+
+Y que hay zonas que podrían usarse si hay una necesidad de jugabilidad o de historia. <break time="0.4s" />
+
+Pero ojo: Rockstar no ha confirmado ninguna expansión. Es solo una puerta abierta. <break time="0.4s" />
+
+¿Qué zona te gustaría que añadieran? Comenta, y suscríbete para enterarte. <break time="0.4s" />
